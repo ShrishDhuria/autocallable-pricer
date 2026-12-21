@@ -1,0 +1,23 @@
+Multi-asset snapshot @ 2026-12-21 23:10 UTC
+  SX5E    spot=  6,120.59  vol=20.10%  div=3.00%
+  SPX     spot=  7,349.16  vol=27.19%  div=1.30%
+  NKY     spot= 60,482.35  vol=37.77%  div=1.80%
+  EUR rate: 3.00%
+  Corr:
+[[1.    0.573 0.416]
+ [0.573 1.    0.304]
+ [0.416 0.304 1.   ]]
+
+PV: 77.4944  (SE 0.0874)
+
+Greeks:
+                 price:  77.52286
+            delta_SX5E:  0.00320
+            gamma_SX5E: -0.00000
+        vega_SX5E_1vol: -0.35041
+             delta_SPX:  0.00312
+             gamma_SPX:  0.00000
+         vega_SPX_1vol: -0.51021
+             delta_NKY:  0.00056
+             gamma_NKY: -0.00000
+         vega_NKY_1vol: -0.68006
